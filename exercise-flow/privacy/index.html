@@ -13,7 +13,7 @@ a { color: #0066cc; } @media (prefers-color-scheme: dark) { body { background: #
 </head>
 <body>
 <h1>Privacy Policy — Exercise Flow</h1>
-<p><em>Last updated: 2026-12-04</em></p>
+<p><em>Last updated: 2026-12-05</em></p>
 <h2>Summary</h2>
 <p>Exercise Flow keeps everything you enter and everything it records on your
 own devices (your iPhone, your Apple Watch) and in Apple Health, if you allow
@@ -25,12 +25,16 @@ the developer or to anyone else.</p>
 store and the app's settings in UserDefaults):</p>
 <ul>
 <li>Your workout logs: exercises, sets, reps, loads, times, notes, and the
-  heart rate, calories, distance and incline recorded with them.</li>
+  heart rate, calories, distance and incline recorded with them, including a
+  compact heart-rate, speed and incline timeline for each session's charts.</li>
 <li>Your setup: places you train and the equipment each has, treadmills and
   their calibration, weekly goals and routine, exercise preferences, load
   units, heart-rate zone settings, and a Bluetooth heart-rate sensor you chose
   to remember (its name and system identifier).</li>
+<li>Machines, exercises and workouts you create yourself.</li>
 <li>Days imported from a workout journal (see below).</li>
+<li>Diagnostic logs of the app's own events (for example when the Watch's
+  heart rate arrived), kept on the device and never sent anywhere.</li>
 </ul>
 <p>The Apple Watch app keeps the workout in progress and a short list of recent
 workouts on the Watch, and exchanges workout details with the iPhone app over
@@ -63,10 +67,14 @@ example, Health's own iCloud sync).</p>
 <li><strong>Motion &amp; Fitness (Apple Watch):</strong> the altimeter, to show how far you
   climbed on outdoor walks, runs and rides.</li>
 <li><strong>Motion sensors (iPhone):</strong> the optional treadmill incline meter reads the
-  phone's tilt while you use it. No permission prompt; nothing is stored
-  except the incline it logs with your workout.</li>
+  phone's tilt while you use it, and during a workout the app reads which way
+  the phone is held to open Live Metrics when you turn it sideways (this can
+  be turned off in Settings). No permission prompt; nothing is stored except
+  the incline it logs with your workout.</li>
 <li><strong>Files:</strong> importing a workout journal reads only the folder of Markdown
-  notes you pick. The files are read, never changed or uploaded.</li>
+  notes you pick. The files are read, never changed or uploaded. Exporting
+  your workouts writes a file only where you choose to send or save it, and
+  importing reads only the file you pick.</li>
 </ul>
 <h2>What we do not do</h2>
 <ul>
